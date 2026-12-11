@@ -3,10 +3,10 @@ README
 Project Title: 
 Women and Gender in Medieval Studies Research Data
 
-Contributors:
-Sophia Hartl
-Emma Hughes
-Sophie Mearns
+Contributors: <br/>
+Sophia Hartl<br/>
+Emma Hughes<br/>
+Sophie Mearns<br/>
 
 Institution and Course:
 
