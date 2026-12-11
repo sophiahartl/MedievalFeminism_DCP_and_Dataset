@@ -54,24 +54,20 @@ All of the articles selected for this dataset were published in the intersection
 
 **Data Dictionary:** <br/>
 
-**DOI/URL:** The DOI or URL providing access to the article.<br/>
-**Title:** The full title of the article.<br/>
-**Author:** The author(s) of the article, as listed in the publication.<br/>
+**DOI/URL:** Digital Object Identifier (DOI) or Uniform Resource Locater (URL) for an individual article. <br/>
+**Title:** Official full title of the article. <br/>
+**Author:** The author(s) of the article, as listed in the publication. <br/>
 **Journal Name:** The name of the journal in which the article was published. <br/>
-**Publication Year:** The year the article was published.<br/>
-**Data Collected:** Whether the researchers collected or generated original data as part of their study.<br/>
-**Data Deposited?:** Records how the article made research data available, using the categories specified for this project:<br/>
-* No Original Data Created: The article did not generate or collect original research data.<br/>
-* Repository: The article's data was deposited in an external data repository.<br/>
-* In Paper: The data was included within the article itself.<br/>
-
-**DOI/URL of Data Deposit:** The DOI, URL, or other identifying reference used to locate the research data associated with an article, when available. Entries marked N/A indicate that no data-deposit link or identifier was recorded.<br/>
-**What Data Repository?:** The name of the repository or data platform where an article’s research data was deposited, when applicable. Entries marked “N/A” indicate that no repository was recorded for the article.<br/>
-**DOI of Cited Data Paper?:** The DOI of a separate data-focused publication cited by the article, when applicable. This refers to a publication describing or presenting a dataset, rather than the DOI of the article itself or the DOI/URL where the data were deposited.<br/>
-**Funding Source:** The funding organization(s), grant(s), or other financial support acknowledged by the authors in the article. We recorded funding information when it was provided.<br/>
-**Raw Data Type:** The primary category assigned to the types of sources or materials that an article analyzed or relied on. Categories include Manuscript, Artwork, Record, Biological, Chronicle, and Literature. See the Data Entry and Classification section for the definitions of these categories<br/>
-**Secondary Raw Data Type:** An additional category recorded when an article analyzed or relied on more than one type of source or material. This column captures a second category when applicable.<br/>
-**Additional Information:** Supplementary notes or details recorded to provide further context about an article's sources, materials, and/or data. A good place to jot something down to remember it for our project because we found it interesting.<br/>
+**Publication Year:** The year in which the article was published in the journal listed. <br/>
+**Data Collected:** This category answers the question was data collected by the author(s) of the paper. <br/>
+**Data Deposited?:** This category answers the question of whether data was deposited in some form. It is based off of Federer, et al 2018 categories for depositing data which include the first 10 categories: Access Restricted, Combination, In Paper, In Paper and SI, In SI, Location Not Stated, N/A, Other, Repository, Upon Request. The authors of this dataset added an 11th category "No Original Data Created" to account for papers that make no mention of any data created. The definitions for the 10 categories from Federer et al 2018 can be found within the paper. <br/>
+**DOI/URL of Data Deposit:** Digital Object Identifier (DOI) or Uniform Resource Locater (URL) for the repository an author(s) has deposited their original data into.  <br/>
+**What Data Repository?:** The name of the data repository in which the author(s) original data has been deposited. <br/>
+**DOI of Cited Data Paper?:** Digital Object Identifier (DOI) of the data paper cited within the article, if there is one. <br/>
+**Funding Source:** The name of the entity that provided funding for the research, if one is listed. <br/>
+**Raw Data Type:** The category of data collected, referenced, or analyzed within the article. <br/>
+**Secondary Raw Data Type:** The category of a secondary type of data collected, referenced, or analyzed within the article. <br/>
+**Additional Information:** Notes from the authors of this dataset about characteristics of individual articles. <br/>
 
 Our Data Dictionary is included in this repository as a .csv file.
 
