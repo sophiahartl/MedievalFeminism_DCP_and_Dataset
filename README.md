@@ -33,14 +33,14 @@ License and Reuse:
 
 DATASET LICENSE
 
-The dataset file (FILE_NAME.csv) is dedicated
+The dataset file (MedievalFeminismDataset.csv) is dedicated
 to the public domain under:
 CC0 1.0 Universal (CC0)
 https://creativecommons.org/publicdomain/zero/1.0/
 
 ANALYSIS & DOCUMENTATION LICENSE
 The written components of this project
-(README.txt) and (DCP_PAPER_NAME.PDF) are
+(README.md) and (MedievalFeminismDCP.PDF) are
 licensed under:
 CC BY 4.0
 https://creativecommons.org/licenses/by/4.0/
