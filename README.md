@@ -52,7 +52,7 @@ Emma Hughes, Sophia Hartl, and Sophie Mearns conducted the Women and Gender in M
 All of the articles selected for this dataset were published in the intersection of the fields of “Medieval Studies” and “Women or Gender Studies,” in the five years of 2020-2026. We selected 80 articles from journals on many topics, including The Chaucer Review, Postmedieval, Speculum, Medieval People, Gender & History, and Peregrinations. Search terms we used included “women,” “gender,” “medieval studies,” “medieval history,” “religion,” and “middle ages.” Women and Gender Studies is an interdisciplinary field, so the articles in the final dataset cover both qualitative and quantitative data, and they come from a range of disciplines, including history, theology, medicine, law, art history, and literature. 
 
 
-Data Dictionary:<br/>
+**Data Dictionary:** <br/>
 
 **DOI/URL:** The DOI or URL providing access to the article.<br/>
 **Title:** The full title of the article.<br/>
