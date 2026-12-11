@@ -69,7 +69,7 @@ All of the articles selected for this dataset were published in the intersection
 **Secondary Raw Data Type:** The category of a secondary type of data collected, referenced, or analyzed within the article. <br/>
 **Additional Information:** Notes from the authors of this dataset about characteristics of individual articles. <br/>
 
-Our Data Dictionary is included in this repository as a .csv file.
+A detailed and expanded Data Dictionary is included in this repository as a .csv file.
 
 
 
