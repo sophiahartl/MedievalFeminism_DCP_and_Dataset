@@ -1,33 +1,31 @@
 README
 
-Project Title: 
+Project Title: <br/>
 Women and Gender in Medieval Studies Research Data
 
 Contributors: <br/>
 Sophia Hartl<br/>
 Emma Hughes<br/>
-Sophie Mearns<br/>
+Sophie Mearns
 
-Institution and Course:
-
-University of California, Los Angeles
-
+Institution and Course:<br/>
+University of California, Los Angeles<br/>
 IS 262A - Data Management and Practice
 
-Field: 
+Field:<br/>
 Medieval Studies
 
-Subfield:
+Subfield:<br/>
 Women & Gender Studies
 
 Version: 1.0
 
 Date: September 2026 - December 2026
 
-Contact Information:
-Sophia Hartl: sophiahartl@g.ucla.edu
-Emma Hughes: efhughes@g.ucla.edu
-Sophie Mearns: sbmearns@g.ucla.edu 
+Contact Information:<br/>
+Sophia Hartl: sophiahartl@g.ucla.edu<br/>
+Emma Hughes: efhughes@g.ucla.edu<br/>
+Sophie Mearns: sbmearns@g.ucla.edu
 
 License and Reuse:
 
@@ -55,24 +53,24 @@ Article Selection:
 All of the articles selected for this dataset were published in the intersection of the fields of “Medieval Studies” and “Women or Gender Studies,” in the five years of 2020-2026. We selected 80 articles from journals on many topics, including The Chaucer Review, Postmedieval, Speculum, Medieval People, Gender & History, and Peregrinations. Search terms we used included “women,” “gender,” “medieval studies,” “medieval history,” “religion,” and “middle ages.” Women and Gender Studies is an interdisciplinary field, so the articles in the final dataset cover both qualitative and quantitative data, and they come from a range of disciplines, including history, theology, medicine, law, art history, and literature. 
 
 
-Data Dictionary:
-DOI/URL: The DOI or URL providing access to the article.
-Title: The full title of the article.
-Author: The author(s) of the article, as listed in the publication.
-Journal Name: The name of the journal in which the article was published. 
-Publication Year: The year the article was published.
-Data Collected: Whether the researchers collected or generated original data as part of their study.
-Data Deposited?: Records how the article made research data available, using the categories specified for this project:
-No Original Data Created: The article did not generate or collect original research data.
-Repository: The article's data was deposited in an external data repository.
-In Paper: The data was included within the article itself.
-DOI/URL of Data Deposit: The DOI, URL, or other identifying reference used to locate the research data associated with an article, when available. Entries marked N/A indicate that no data-deposit link or identifier was recorded.
-What Data Repository?: The name of the repository or data platform where an article’s research data was deposited, when applicable. Entries marked “N/A” indicate that no repository was recorded for the article.
-DOI of Cited Data Paper?: The DOI of a separate data-focused publication cited by the article, when applicable. This refers to a publication describing or presenting a dataset, rather than the DOI of the article itself or the DOI/URL where the data were deposited.
-Funding Source: The funding organization(s), grant(s), or other financial support acknowledged by the authors in the article. We recorded funding information when it was provided.
-Raw Data Type: The primary category assigned to the types of sources or materials that an article analyzed or relied on. Categories include Manuscript, Artwork, Record, Biological, Chronicle, and Literature. See the Data Entry and Classification section for the definitions of these categories
-Secondary Raw Data Type: An additional category recorded when an article analyzed or relied on more than one type of source or material. This column captures a second category when applicable.
-Additional Information: Supplementary notes or details recorded to provide further context about an article's sources, materials, and/or data. A good place to jot something down to remember it for our project because we found it interesting.
+Data Dictionary:<br/>
+DOI/URL: The DOI or URL providing access to the article.<br/>
+Title: The full title of the article.<br/>
+Author: The author(s) of the article, as listed in the publication.<br/>
+Journal Name: The name of the journal in which the article was published. <br/>
+Publication Year: The year the article was published.<br/>
+Data Collected: Whether the researchers collected or generated original data as part of their study.<br/>
+Data Deposited?: Records how the article made research data available, using the categories specified for this project:<br/>
+* No Original Data Created: The article did not generate or collect original research data.<br/>
+* Repository: The article's data was deposited in an external data repository.<br/>
+* In Paper: The data was included within the article itself.<br/>
+DOI/URL of Data Deposit: The DOI, URL, or other identifying reference used to locate the research data associated with an article, when available. Entries marked N/A indicate that no data-deposit link or identifier was recorded.<br/>
+What Data Repository?: The name of the repository or data platform where an article’s research data was deposited, when applicable. Entries marked “N/A” indicate that no repository was recorded for the article.<br/>
+DOI of Cited Data Paper?: The DOI of a separate data-focused publication cited by the article, when applicable. This refers to a publication describing or presenting a dataset, rather than the DOI of the article itself or the DOI/URL where the data were deposited.<br/>
+Funding Source: The funding organization(s), grant(s), or other financial support acknowledged by the authors in the article. We recorded funding information when it was provided.<br/>
+Raw Data Type: The primary category assigned to the types of sources or materials that an article analyzed or relied on. Categories include Manuscript, Artwork, Record, Biological, Chronicle, and Literature. See the Data Entry and Classification section for the definitions of these categories<br/>
+Secondary Raw Data Type: An additional category recorded when an article analyzed or relied on more than one type of source or material. This column captures a second category when applicable.<br/>
+Additional Information: Supplementary notes or details recorded to provide further context about an article's sources, materials, and/or data. A good place to jot something down to remember it for our project because we found it interesting.<br/>
 
 Our Data Dictionary is included in this repository as a .csv file.
 
@@ -98,11 +96,11 @@ Biological: biological or physical evidence derived from human, animal, or plant
 Chronicle: Historical narratives or accounts documenting events, people ot developments over time, typically organized chronologically. 
 
 
-Data Cleaning and Standardization:
+Data Cleaning and Standardization:<br/>
 Information for this dataset was collected through a review of 80 scholarly articles. Each group member reviewed 26 selected articles and recorded relevant information in a shared spreadsheet using the 14 established classification categories defined in our data dictionary. As the project progressed, we refined our classification categories, adding a “second raw data” category to ensure accurate collection of types of sources and materials encountered within articles. When information was unavailable or not applicable we recorded this as N/A where appropriate. 
 
 
-Reuse Guidance: 
+Reuse Guidance: <br/>
 Our dataset may be useful to researchers and students interested in medieval studies, particularly those studying women and gender in the medieval period. It provides a comprehensive overview of the sources and materials used in selected scholarly articles, as well as information about data collection, availability, repositories, and funding. The dataset is limited to 80 articles selected for this project and is not intended to represent the entirety of research in medieval studies or gender studies under the medieval studies guise. This is an interdisciplinary subject with influences and research in many fields. Our classifications reflect the group's interpretation of the materials discussed in each article. 
 
 
